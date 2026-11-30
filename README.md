@@ -134,9 +134,9 @@ Actual acquisition and fabrication costs reported in Brazilian reais (**BRL, R$*
 
 This mechanical project is part of an integrated open-source FDM-to-DIW ecosystem:
 
-- **Marlin Firmware & Printer Configuration:** [bruno-egami/Marlin-2.1.2_Cliever-CL2Pro](https://github.com/bruno-egami/Marlin-2.1.2_Cliever-CL2Pro) — Zenodo DOI: [`10.5281/zenodo.20834948`](https://doi.org/10.5281/zenodo.20834948)
-- **Parametric G-code Generation (*FullControl*):** Zenodo DOI: [`10.5281/zenodo.20834973`](https://doi.org/10.5281/zenodo.20834973)
-- **OpenCV Green-State Dimensional Metrology:** Zenodo DOI: [`10.5281/zenodo.20834980`](https://doi.org/10.5281/zenodo.20834980)
+- **Marlin Firmware & Printer Configuration:** [bruno-egami/Marlin-2.1.2_Cliever-CL2Pro](https://github.com/bruno-egami/Marlin-2.1.2_Cliever-CL2Pro)
+- **Parametric G-code Generation (*FullControl*):** [bruno-egami/fullcontrol](https://github.com/bruno-egami/fullcontrol)
+- **OpenCV Green-State Dimensional Metrology:** [bruno-egami/opencv](https://github.com/bruno-egami/opencv)
 
 ---
 
