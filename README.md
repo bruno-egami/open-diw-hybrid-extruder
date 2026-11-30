@@ -7,6 +7,13 @@ Open-source mechanical design files for a **low-cost, two-stage hybrid extrusion
 
 This hardware assembly was designed, fabricated, and experimentally validated using aqueous kaolin suspensions (60.8–65.7 wt% solids) on a converted Cliever CL2Pro CoreXY printer.
 
+<p align="center">
+  <img src="Perspectiva-conjunto_R02.png" width="300" alt="Open DIW Hybrid Extruder isometric CAD perspective">
+</p>
+<p align="center">
+  <em>Isometric CAD view of the secondary DIW extrusion printhead (PETG housing, NEMA 17 drive with 3:1 belt reduction, tangential pneumatic feed inlet, and 10G Luer-Lock nozzle).</em>
+</p>
+
 ---
 
 ## Key Features & Architecture
@@ -17,12 +24,36 @@ The extruder employs a **two-stage hybrid architecture** to separate bulk materi
    - Sealed **DN 50 mm PVC** reservoir equipped with an internal floating piston that isolates compressed air from the homogenized ceramic paste.
    - Feeds the paste continuously through polyurethane tubing into the secondary printhead (tested over **1.0–6.0 bar**), reducing air entrapment and stabilizing feeding pressure.
 
+<p align="center">
+  <img src="reservatorio.png" width="780" alt="Primary pneumatic PVC reservoir cutaway CAD view">
+</p>
+<p align="center">
+  <em>CAD cutaway of the primary pneumatic reservoir: PVC cylinder and threaded caps (white), isolating piston (yellow), ceramic paste (brown), and compressed-air/feed polyurethane tubing (blue).</em>
+</p>
+
 2. **Secondary Stage (Moving Screw Printhead)**
    - **Body:** 3D-printed in **PETG** and internally coated with a **405 nm UV-curable acrylate resin** (*Standard Clear, 3DLab*) to promote hydraulic sealing under elevated pressure gradients (up to 6.0 bar).
    - **Drive:** **NEMA 17** stepper motor coupled to a **3:1 timing belt reduction**.
    - **Feed Pocket:** Tangentially offset inlet designed to minimize fluid stagnation zones and favor initial mechanical drag into the screw channels.
    - **Archimedean Screw:** **16 mm** nominal outer diameter, **97 mm** effective length, variable pitch decreasing from **20 mm** (feed zone) to **10 mm** (discharge zone) — a **2:1 initial-to-final pitch ratio** — combined with a **1° internal core taper** to promote local compaction and shear-thinning flow.
    - **Nozzle Interface:** 3D-printed conical transition adapter coupled to a **10G Luer-Lock blunt needle** (**3.0 mm ID / 3.5 mm OD**).
+
+### Secondary Stage CAD Views
+
+<table>
+  <tr>
+    <td align="center" valign="bottom"><img src="Montagem-geral_R02.png" height="320" alt="General assembly view"></td>
+    <td align="center" valign="bottom"><img src="Extrusora_R02.png" height="320" alt="Exploded mechanical drive view"></td>
+    <td align="center" valign="bottom"><img src="Extrusora2_R02.png" height="320" alt="Exploded extrusion chamber and screw view"></td>
+    <td align="center" valign="bottom"><img src="Corte_R02.png" height="320" alt="Cross-sectional helical profile view"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>(a) General printhead assembly</em></td>
+    <td align="center"><em>(b) NEMA 17 drive &amp; 3:1 belt reduction</em></td>
+    <td align="center"><em>(c) Extrusion chamber &amp; Archimedean screw</em></td>
+    <td align="center"><em>(d) Cross-section &amp; helical profile</em></td>
+  </tr>
+</table>
 
 ---
 
@@ -48,19 +79,35 @@ During experimental validation with dense kaolin pastes requiring **4.0–6.0 ba
 - **Reinforce all threaded PVC and pneumatic connections** (sealant/PTFE tape, shaft seal, and bearings rated for the operating pressure range).
 - **Compact pastes incrementally** inside the PVC reservoir to minimize entrapped air pockets before pressurization.
 
+See [CAD/STL/INSTRUCTIONS.md](CAD/STL/INSTRUCTIONS.md) for complete 3D printing, UV-resin sealing, assembly, operation, and maintenance guidelines.
+
 ---
 
 ## Repository Structure
 
 ```text
 open-diw-hybrid-extruder/
-├── CAD/            # Native parametric CAD assemblies and editable source files (STEP / F3D)
-├── STL/            # Ready-to-slice 3D-printable parts (housing, screw, transition cone, piston)
-├── BOM/            # Bill of materials, off-the-shelf hardware specs, and cost breakdown
-├── docs/           # Assembly diagrams, sealing notes, and exploded views
-├── CITATION.cff    # Machine-readable citation metadata
-├── LICENSE         # CC BY-SA 4.0 full license text
-└── README.md       # Project documentation
+├── CAD/
+│   └── STL/
+│       ├── Camisa.stl                  # Secondary extrusion chamber housing (with tangential inlet)
+│       ├── Embolo-A.stl                # Primary reservoir piston assembly (part A)
+│       ├── Embolo-B.stl                # Primary reservoir piston assembly (part B)
+│       ├── Rosca16_R02.stl             # Variable-pitch 16 mm Archimedean screw (20 → 10 mm, 1° taper)
+│       ├── Rosca-femea-BSP-meia .stl   # 1/2" BSP female-thread adapter / fitting component
+│       ├── Suporte-motor-topo.stl      # Top stepper-motor & pulley support plate
+│       ├── espacador.stl               # Drive carriage spacer
+│       ├── suporte-motor_R02.stl       # Lower NEMA 17 motor & reduction mount
+│       ├── suporte_extrusora.stl       # X-carriage extruder mounting bracket
+│       └── INSTRUCTIONS.md             # 3D printing, UV-resin sealing, assembly & cleaning guide
+├── Corte_R02.png                       # Cross-sectional view of the assembled printhead
+├── Extrusora_R02.png                   # Exploded view of the mechanical drive assembly
+├── Extrusora2_R02.png                  # Exploded view of the extrusion chamber and screw
+├── Montagem-geral_R02.png              # General assembly view of the printhead
+├── Perspectiva-conjunto_R02.png        # Isometric CAD view of the secondary printhead
+├── reservatorio.png                    # CAD cutaway of the primary pneumatic PVC reservoir
+├── CITATION.cff                        # Machine-readable citation metadata
+├── LICENSE                             # CC BY-SA 4.0 full license text
+└── README.md                           # Project documentation
 ```
 
 ---
