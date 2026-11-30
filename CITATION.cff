@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use or adapt this hardware design, please cite both this repository and the associated manuscript."
+title: "Open DIW Hybrid Extruder: Two-Stage Pneumatic and Archimedean Screw Extrusion System for Ceramic 3D Printing"
+type: dataset
+version: "1.0.0"
+date-released: "2026-11-30"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/bruno-egami/open-diw-hybrid-extruder"
+url: "https://github.com/bruno-egami/open-diw-hybrid-extruder"
+abstract: >-
+  Open-source mechanical design files (CAD/STEP/STL and BOM) for a low-cost,
+  two-stage hybrid Direct Ink Writing (DIW / robocasting) extruder combining a
+  sealed DN 50 mm PVC pneumatic pre-pressurization reservoir with an
+  Archimedean screw dosing printhead (16 mm OD, 97 mm effective length, 2:1
+  initial-to-final pitch ratio from 20 mm to 10 mm, and 1-degree core taper)
+  for ceramic additive manufacturing.
+keywords:
+  - direct ink writing
+  - robocasting
+  - ceramic 3D printing
+  - open-source hardware
+  - clay extruder
+  - Archimedean screw
+  - 3D printer conversion
+authors:
+  - family-names: "Egami"
+    given-names: "Bruno Kenji Nishitani"
+    email: "bruno.egami@farroupilha.ifrs.edu.br"
+    orcid: "https://orcid.org/0009-0000-7493-4306"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS), Campus Farroupilha"
+  - family-names: "Villanova"
+    given-names: "Daniela Lupinacci"
+    orcid: "https://orcid.org/0000-0003-3145-1456"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS), Campus Farroupilha"
+references:
+  - type: software
+    title: "Marlin-2.1.2_Cliever-CL2Pro: DIW conversion firmware repository"
+    authors:
+      - family-names: "Egami"
+        given-names: "Bruno Kenji Nishitani"
+        orcid: "https://orcid.org/0009-0000-7493-4306"
+    repository-code: "https://github.com/bruno-egami/Marlin-2.1.2_Cliever-CL2Pro"
+    doi: "10.5281/zenodo.20834948"
+    year: 2026
